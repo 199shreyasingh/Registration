@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--bg: #0f172a;
+	--fg: #e2e8f0;
+	--card: #111827;
+	--accent: #6366f1;
+}
+
+html, body, #root {
+	height: 100%;
+}
+
+body {
+	margin: 0;
+	background: linear-gradient(135deg, #0f172a 0%, #1f2937 100%);
+	color: var(--fg);
+}

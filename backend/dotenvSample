@@ -1,0 +1,5 @@
+JWT_SECRET=dev_super_secret_change_me
+PORT=4000
+DATABASE_URL=./data/app.db
+RESET_TOKEN_TTL_MINUTES=30
+FRONTEND_BASE_URL=http://localhost:5174
